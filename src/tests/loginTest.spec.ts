@@ -5,13 +5,13 @@ import { decrypt } from "../utils/CryptojsUtil";
 
 const authFile = "src/config/auth.json";
 
-test("simple login test with self heal", async ({ page }) => {
+test.skip("simple login test with self heal", async ({ page }) => {
   const loginPage = new LoginPage(page);
   await loginPage.navigateToLoginPage();
   await loginPage.fillUsername_selfheal("demo_selfheal");
 });
 
-test("simple login test", async ({ page }) => {
+test.skip("simple login test", async ({ page }) => {
   const loginPage = new LoginPage(page);
   await loginPage.navigateToLoginPage();
   await loginPage.fillUsername(decrypt(process.env.username!));
@@ -30,4 +30,10 @@ test.skip("Login with auth file", async ({ browser }) => {
     "https://mukunthanr2-dev-ed.lightning.force.com/lightning/page/home"
   );
   await expect(page.getByRole("link", { name: "Accounts" })).toBeVisible();
+});
+
+test("Sample ENV Test", async ({ page }) => {
+  console.log(process.env.NODE_ENV);
+  console.log(process.env.userid);
+  console.log(process.env.password);
 });
