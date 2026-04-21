@@ -24,6 +24,7 @@ export default class LoginPage {
   }
 
   async fillUsername(username: string) {
+    console.log("Attempting to fill username using value: ", username);
     await this.page.locator(this.usernameInputSelector).fill(username);
     logger.info("Filled username");
   }
@@ -37,6 +38,7 @@ export default class LoginPage {
   }
 
   async fillPassword(password: string) {
+    console.log("Attempting to fill password using value: ", password);
     await this.page.locator(this.passwordInputSelector).fill(password);
     logger.info("Filled pasword");
   }

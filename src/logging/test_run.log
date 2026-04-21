@@ -2,3 +2,52 @@
 2026-04-20T17:11:27+05:30 [info]: Filled username
 2026-04-20T17:13:52+05:30 [info]: Navigated to login.salesforce.com
 2026-04-20T17:13:52+05:30 [info]: Found valid element with locator: #username
+2026-04-21T15:56:15+05:30 [info]: Navigated to login.salesforce.com
+2026-04-21T15:56:15+05:30 [info]: Filled username
+2026-04-21T15:56:15+05:30 [info]: Filled pasword
+2026-04-21T15:56:23+05:30 [info]: Clicked login button
+2026-04-21T15:56:52+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" with timeout 50000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-04-21T16:08:16+05:30 [info]: Navigated to login.salesforce.com
+2026-04-21T16:08:17+05:30 [info]: Filled username
+2026-04-21T16:08:17+05:30 [info]: Filled pasword
+2026-04-21T16:08:18+05:30 [info]: Clicked login button
+2026-04-21T16:08:56+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" with timeout 50000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-04-21T16:16:38+05:30 [info]: Navigated to login.salesforce.com
+2026-04-21T16:16:39+05:30 [info]: Filled username
+2026-04-21T16:16:39+05:30 [info]: Filled pasword
+2026-04-21T16:16:49+05:30 [info]: Clicked login button
+2026-04-21T16:17:19+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" with timeout 50000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-04-21T16:27:48+05:30 [info]: Navigated to login.salesforce.com
+2026-04-21T16:27:48+05:30 [info]: Filled username
+2026-04-21T16:27:48+05:30 [info]: Filled pasword
+2026-04-21T16:27:53+05:30 [info]: Clicked login button
+2026-04-21T16:28:20+05:30 [info]: Service Title is visible
+2026-04-21T16:28:20+05:30 [info]: Test for login is completed
+2026-04-21T16:28:21+05:30 [info]: Auth state is saved
