@@ -18,6 +18,7 @@ export default class ContactPage {
     await this.page.getByRole('link', { name: this.contactsLink }).click();
     await this.page.getByRole('button', { name: this.newButtonLocator }).click();
     logger.info("New button is clicked");
+    await this.page.waitForTimeout(10000);
     await this.page.getByPlaceholder(this.firstNameTextFieldLocator).click();
     await this.page.getByPlaceholder(this.firstNameTextFieldLocator).fill(fname);
     logger.info(`First name is filled as ${fname}`)
@@ -33,6 +34,8 @@ export default class ContactPage {
 }
 
 async expectContactLabelContainsFirstNameAndLastName(fname: string, lname:string) {
+  await this.page.waitForTimeout(10000);
+  await this.page.waitForSelector(this.contactFullNameLabelLocator, { state: "visible" });
   await expect(this.page.locator(this.contactFullNameLabelLocator)).toContainText(`${fname} ${lname}` );
     logger.info(`New contact created and ${fname} ${lname} is visible`)
     await this.page.getByRole('link', { name: this.contactsLink }).click();

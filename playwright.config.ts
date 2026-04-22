@@ -19,7 +19,7 @@ if (!process.env.NODE_ENV) {
  * See https://playwright.dev/docs/test-configuration.
  */
 export default defineConfig({
-  timeout: 45000,
+  timeout: 10000,
 
   testDir: "./src/tests",
   /* Run tests in files in parallel */
@@ -64,10 +64,10 @@ export default defineConfig({
     // },
 
     // /* Test against mobile viewports. */
-    // {
-    //   name: 'Mobile Chrome',
-    //   use: { ...devices['Pixel 5'] },
-    // },
+     {
+       name: 'Mobile Chrome',
+       use: { ...devices['Pixel 5'] },
+     },
     // {
     //   name: 'Mobile Safari',
     //   use: { ...devices['iPhone 12'] },

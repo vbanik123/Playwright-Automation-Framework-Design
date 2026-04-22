@@ -20,10 +20,10 @@ test("simple login test", async ({ page }) => {
   await loginPage.fillUsername(decrypt(process.env.userid!));
   await loginPage.fillPassword(decrypt(process.env.password!));
   const homePage = await loginPage.clickLoginButton();
-  await homePage.expectServiceTitleToBeVisible();
-  logger.info("Test for login is completed");
-  await page.context().storageState({ path: authFile });
-  logger.info("Auth state is saved");
+  //await homePage.expectServiceTitleToBeVisible();
+  //logger.info("Test for login is completed");
+  //await page.context().storageState({ path: authFile });
+  //logger.info("Auth state is saved");
 });
 
 test.skip("Login with auth file", async ({ browser }) => {

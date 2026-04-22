@@ -28,3 +28,87 @@ Call log:
 [2m  - Expect "toBeVisible" with timeout 50000ms[22m
 [2m  - waiting for getByTitle('Service')[22m
 
+2026-04-22T08:33:18+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" with timeout 50000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-04-22T08:44:24+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" with timeout 50000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-04-22T08:45:34+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" with timeout 50000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-04-22T09:22:33+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" with timeout 50000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-04-22T11:03:14+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "to.be.visible" with timeout 50000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-04-22T11:03:40+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" with timeout 50000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-04-22T11:03:59+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" with timeout 50000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-04-22T11:15:22+05:30 [error]: Error clicking login button: Error: locator.click: Test timeout of 10000ms exceeded.
+Call log:
+[2m  - waiting for locator('#Login')[22m
+[2m    - locator resolved to <input id="Login" name="Login" type="submit" value="Log In" class="button r4 wide primary"/>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+
+2026-04-22T11:16:02+05:30 [error]: Error clicking login button: Error: locator.click: Test timeout of 10000ms exceeded.
+Call log:
+[2m  - waiting for locator('#Login')[22m
+[2m    - locator resolved to <input id="Login" name="Login" type="submit" value="Log In" class="button r4 wide primary"/>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+
